@@ -1,0 +1,11 @@
+{
+  "description": "Weirdest Job Title: Blind Judge Showdown \u2014 The weirdest job title imaginable (make.fun bounty entry)",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-rusdyxbt-weirdest-job-title-blind-judge-showdown-552d7922",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
